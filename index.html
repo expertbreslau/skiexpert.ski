@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SkiExpert strona</title>
+<meta name="claude:search" content="Projekt strony internetowej instruktora narciarstwa SkiExpert w trzech językach (polski, niemiecki, angielski). Zawiera ofertę lekcji, historię instruktora, miejsca nauki, blog i formularz kontaktowy z WhatsApp. Biało-czerwona alpejska kolorystyka z ilustracją gór i narciarza.">
+<meta name="description" id="mdesc" content="Lekcje narciarstwa, snowboardu i biegówek dla dzieci, dorosłych i rodzin. Instruktor z doświadczeniem ze St. Moritz i Hintertux. Czarna Góra, Szklarska Poręba, konsultacje online.">
+<link rel="canonical" href="https://skiexpert.ski/">
+<link rel="alternate" hreflang="pl" href="https://skiexpert.ski/pl/">
+<link rel="alternate" hreflang="de" href="https://skiexpert.ski/de/">
+<link rel="alternate" hreflang="en" href="https://skiexpert.ski/en/">
+<link rel="alternate" hreflang="x-default" href="https://skiexpert.ski/">
+<meta property="og:title" content="SkiExpert: instruktor narciarstwa, Czarna Góra i Alpy">
+<meta property="og:description" content="Lekcje indywidualne i grupowe, rodziny z dziećmi, doskonalenie techniki, trening przygotowawczy i konsultacje online.">
+<meta property="og:url" content="https://skiexpert.ski/">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@600;800&family=Source+Sans+3:wght@400;600;700&display=swap&subset=latin-ext,cyrillic" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SportsActivityLocation","name":"SkiExpert","url":"https://skiexpert.ski/","description":"Instruktor narciarstwa zjazdowego, snowboardu i narciarstwa biegowego oraz trener personalny. Lekcje na Czarnej Górze, w Szklarskiej Porębie, Hintertux i St. Moritz, konsultacje online.","areaServed":["Czarna Góra","Szklarska Poręba","Hintertux","St. Moritz"],"knowsLanguage":["pl","de","en"],"sameAs":["https://www.instagram.com/afterfiftyfit/"]}
+</script>
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1215);--ink:light-dark(#15181b,#eef1f3);--mut:light-dark(#545d66,#a3adb6);
+--red:light-dark(#d1202b,#ff4d57);--redk:#d1202b;--ice:light-dark(#e3f2f7,#16232b);--line:light-dark(#d9e0e4,#2a333a);
+--card:light-dark(#ffffff,#161b1f);--sky1:light-dark(#bfe2ef,#0b1a2a);--sky2:light-dark(#f3fafc,#25405a);
+--m3:light-dark(#a9c4d3,#2b4258);--m2:light-dark(#7f9cb0,#3a5670);--snow:light-dark(#ffffff,#dbe4ec);--shade:light-dark(#d5e6ef,#9fb2c4);
+--pine:light-dark(#1f3b33,#0d1d18);--dark:#14171a;
+--h:"Fira Sans Extra Condensed","Arial Narrow",Arial,sans-serif;--b:"Source Sans 3","Segoe UI",Arial,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--b);overflow-x:clip}
+h1,h2,h3{font-family:var(--h);font-weight:800;line-height:1.05;margin:0 0 .5em}
+h1{font-size:clamp(36px,5.4vw,60px);max-width:16ch}
+h2{font-size:clamp(32px,4vw,48px)}
+h3{font-size:24px;font-weight:600}
+p{margin:0 0 1em;max-width:65ch}
+a{color:inherit}
+img,svg{max-width:100%}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin-inline:auto}
+.lead{font-size:19px;color:var(--mut)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font:600 17px var(--b);text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn.p{background:var(--redk);color:#fff}
+.btn.p:hover{background:#b3141f}
+.btn.g{border-color:currentColor;background:transparent;color:inherit}
+.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #2aa3d6;outline-offset:2px}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* nav */
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:20px;min-height:64px;padding-inline:max(5vw,16px);max-width:calc(1240px + 10vw);margin-inline:auto}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
+.logo svg{width:38px;height:38px}
+.wm{font:800 25px/1 var(--h);letter-spacing:.01em}
+.wm b{color:var(--red);font-weight:800}
+.links{display:flex;gap:22px;margin-inline-start:auto}
+.links a{text-decoration:none;font-weight:600;font-size:16px}
+.links a:hover{color:var(--red)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang button{font:700 14px var(--b);min-width:40px;min-height:36px;border:0;border-radius:999px;background:none;color:var(--ink);cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.nav .btn{min-height:42px;padding:0 18px;font-size:16px}
+@media(max-width:980px){.links{display:none}.lang{margin-inline-start:auto}}
+@media(max-width:560px){.nav .btn{display:none}.wm{font-size:22px}}
+
+/* hero */
+.hero{background:linear-gradient(var(--sky1),var(--sky2));position:relative}
+.hero .txt{padding:clamp(36px,6vw,84px) max(5vw,16px) 0;max-width:calc(1240px + 10vw);margin-inline:auto}
+.hero .lead{color:var(--ink);opacity:.85;max-width:56ch}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 14px}
+.disc{font-weight:600;font-size:16px;color:var(--mut)}
+.hero svg.scene{display:block;width:100%;height:clamp(240px,42vw,520px);margin-top:-2vw}
+
+/* facts */
+.facts{background:var(--redk);color:#fff}
+.fgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.fgrid div{border-top:2px solid rgba(255,255,255,.55);padding-top:14px}
+.fgrid strong{display:block;font:800 clamp(44px,5vw,64px)/1 var(--h)}
+.fgrid span{display:block;margin-top:8px;font-size:16px}
+.creds{margin-top:36px;display:flex;flex-wrap:wrap;gap:10px}
+.creds span{border:1px solid rgba(255,255,255,.6);border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px}
+@media(max-width:900px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.fgrid{grid-template-columns:minmax(0,1fr)}}
+
+/* offer */
+.ogrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}
+.o{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column}
+.o h3{margin-bottom:.35em}
+.o p{font-size:16px;color:var(--mut);flex:1}
+.o small{font-weight:700;font-size:14px;color:var(--red)}
+.o svg{width:40px;height:40px;margin-bottom:14px;color:var(--red)}
+.o.cta{background:var(--dark);color:#fff;border-color:var(--dark)}
+.o.cta p{color:#c9d1d7}
+@media(max-width:1000px){.ogrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.ogrid{grid-template-columns:minmax(0,1fr)}}
+
+/* process */
+.proc{background:var(--ice)}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;margin-top:40px;position:relative}
+.steps::before{content:"";position:absolute;left:10px;right:10px;top:11px;border-top:3px dashed var(--red);opacity:.6}
+.st{position:relative}
+.st i{display:block;width:24px;height:24px;border-radius:50%;background:var(--redk);border:5px solid var(--ice);box-sizing:content-box;margin:-5px 0 14px -5px}
+.st h3{font-size:22px}
+.st p{font-size:16px;color:var(--mut)}
+@media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr);gap:0}.steps::before{left:11px;right:auto;top:10px;bottom:10px;border-top:0;border-left:3px dashed var(--red)}.st{padding-left:48px;padding-bottom:18px}.st i{position:absolute;left:0;top:0;margin:-5px 0 0 -5px}}
+
+/* about */
+.ab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:start}
+.ph{aspect-ratio:4/5;border-radius:16px;background:repeating-linear-gradient(135deg,var(--ice) 0 14px,transparent 14px 28px),var(--card);border:2px dashed var(--line);display:grid;place-items:center;text-align:center;padding:24px;color:var(--mut);font-weight:600}
+.tl{margin-top:28px;border-left:3px solid var(--redk);padding-left:22px}
+.tl div{margin-bottom:18px}
+.tl b{display:block;font:800 22px/1.1 var(--h)}
+.tl span{font-size:16px;color:var(--mut)}
+@media(max-width:820px){.ab{grid-template-columns:minmax(0,1fr)}.ph{aspect-ratio:16/10}}
+
+/* places */
+.pl{background:var(--dark);color:#fff}
+.pl .lead{color:#b9c3cb}
+.pgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}
+.pc{border-radius:14px;overflow:hidden;background:#1d2227;display:flex;flex-direction:column}
+.pc svg{display:block;width:100%;height:110px}
+.pc div{padding:18px 20px 22px}
+.pc h3{margin-bottom:2px}
+.pc em{font-style:normal;color:#ff8a90;font-weight:600;font-size:15px}
+.pc p{margin:.6em 0 0;font-size:16px;color:#c9d1d7}
+.pc.main{outline:3px solid var(--redk)}
+.online{margin-top:22px;font-size:17px;color:#d5dce1}
+@media(max-width:1000px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+
+/* reviews, blog */
+.rgrid,.bgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.rv{border:2px dashed var(--line);border-radius:14px;padding:22px;color:var(--mut);min-height:160px}
+.rv q{display:block;font:600 30px/1 var(--h);color:var(--red);margin-bottom:8px;quotes:none}
+.bgrid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.bp{border-top:3px solid var(--ink);padding-top:14px}
+.bp small{font-weight:700;color:var(--red);font-size:14px}
+.bp h3{font-size:22px;margin:.3em 0 .4em}
+.bp p{font-size:16px;color:var(--mut)}
+.note{font-size:14px;color:var(--mut);margin-top:16px}
+@media(max-width:1000px){.bgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.rgrid,.bgrid{grid-template-columns:minmax(0,1fr)}}
+.alt{background:var(--ice)}
+
+/* contact */
+.ct{background:var(--redk);color:#fff}
+.cg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px)}
+.ct .lead{color:#ffe3e4}
+.ch{display:grid;gap:12px;margin-top:24px}
+.ch a{display:flex;align-items:center;gap:14px;text-decoration:none;background:rgba(0,0,0,.14);border-radius:12px;padding:12px 16px;min-height:56px}
+.ch a:hover{background:rgba(0,0,0,.24)}
+.ch svg{width:26px;height:26px;flex:none}
+.ch b{display:block;font-size:14px;font-weight:600;opacity:.8}
+.ch span{font-weight:700;font-size:18px}
+form{background:var(--card);color:var(--ink);border-radius:18px;padding:clamp(20px,3vw,34px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.full{grid-column:1/-1}
+input,select,textarea{font:16px var(--b);color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:120px;resize:vertical}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.chk input{width:22px;min-height:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--redk)}
+.fb{display:flex;flex-wrap:wrap;gap:12px}
+.fb .btn.g{color:var(--ink)}
+#ok{display:none;background:var(--ice);border-radius:10px;padding:14px 16px;font-weight:600}
+#ok.on{display:block}
+@media(max-width:820px){.cg{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){form{grid-template-columns:minmax(0,1fr)}}
+
+footer{background:var(--dark);color:#c9d1d7;font-size:15px}
+footer .in{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
+footer .wm{color:#fff}
+.wa{position:fixed;right:16px;bottom:16px;z-index:20;width:58px;height:58px;border-radius:50%;background:#1faa59;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.wa svg{width:30px;height:30px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+ <nav class="nav">
+  <a class="logo" href="#top" aria-label="SkiExpert">
+   <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#d1202b"/><path d="M6 37 19 15l6 9 5-7 12 20Z" fill="#fff"/><path d="M14 37c6-3 4-7 10-9s5-6 9-7" fill="none" stroke="#d1202b" stroke-width="2.6" stroke-linecap="round"/></svg>
+   <span class="wm">ski<b>expert</b></span>
+  </a>
+  <div class="links">
+   <a href="#oferta" data-i="nOffer"></a><a href="#o-mnie" data-i="nAbout"></a><a href="#gdzie" data-i="nPlaces"></a><a href="#blog" data-i="nBlog"></a><a href="#kontakt" data-i="nContact"></a>
+  </div>
+  <div class="lang" role="group" aria-label="Język / Sprache / Language">
+   <button type="button" id="l-pl" data-l="pl">PL</button><button type="button" id="l-de" data-l="de">DE</button><button type="button" id="l-en" data-l="en">EN</button>
+  </div>
+  <a class="btn p" href="#kontakt" data-i="nCta"></a>
+ </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="txt">
+  <h1 data-i="h1"></h1>
+  <p class="lead" data-i="lead"></p>
+  <div class="cta">
+   <a class="btn p" href="#kontakt" data-i="b1"></a>
+   <a class="btn g" href="https://wa.me/48600000000" id="wa1"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>WhatsApp</a>
+  </div>
+  <p class="disc" data-i="disc"></p>
+ </div>
+ <svg class="scene" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Narciarz w czerwonej kurtce skręca na stoku pod alpejskimi szczytami">
+  <defs>
+   <linearGradient id="sn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--snow)"/><stop offset="1" stop-color="var(--shade)"/></linearGradient>
+  </defs>
+  <circle cx="1180" cy="120" r="54" fill="var(--sky2)" opacity=".9"/>
+  <!-- far range -->
+  <path d="M0 300 120 210 210 250 330 150 430 230 520 190 640 260 760 170 880 240 990 140 1120 230 1230 180 1340 240 1440 200V520H0Z" fill="var(--m3)"/>
+  <!-- mid range -->
+  <path d="M0 360 150 250 260 320 400 200 520 300 610 260 720 330 860 220 980 310 1100 240 1220 320 1330 270 1440 310V520H0Z" fill="var(--m2)"/>
+  <path d="M400 200 352 240 380 236 400 252 420 234 452 242Z M860 220 815 256 842 252 860 268 880 250 905 258Z M150 250 112 278 138 276 152 290 170 276 192 282Z M1100 240 1065 266 1090 264 1104 276 1120 262 1142 268Z" fill="var(--snow)"/>
+  <!-- near slope -->
+  <path d="M0 520V380C220 340 420 330 640 360S1080 430 1440 330V520Z" fill="url(#sn)"/>
+  <path d="M640 360C860 390 1080 430 1440 330V400C1150 470 900 450 700 400Z" fill="var(--shade)" opacity=".55"/>
+  <!-- trees -->
+  <g fill="var(--pine)">
+   <path d="M1290 380l26-80 26 80Z M1330 372l22-66 22 66Z M1368 364l28-90 28 90Z M1250 392l20-56 20 56Z M40 400l22-70 22 70Z M80 392l18-52 18 52Z"/>
+  </g>
+  <!-- track -->
+  <path d="M300 520C380 470 560 480 600 440S700 400 760 400" fill="none" stroke="var(--shade)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M314 520C394 476 572 488 612 448S710 410 762 408" fill="none" stroke="var(--shade)" stroke-width="5" stroke-linecap="round"/>
+  <!-- skier -->
+  <g transform="translate(770 330) rotate(-14)">
+   <ellipse cx="6" cy="84" rx="58" ry="6" fill="var(--shade)" opacity=".8"/>
+   <path d="M-40 74h92" stroke="#15181b" stroke-width="5" stroke-linecap="round"/>
+   <path d="M-34 82h92" stroke="#15181b" stroke-width="5" stroke-linecap="round"/>
+   <path d="M-6 30l-8 24 6 20M10 30l2 22-6 22" fill="none" stroke="#2b3036" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+   <path d="M-14 0c8-8 26-6 30 6l-2 28h-26Z" fill="#d1202b"/>
+   <path d="M14 4c-2 6-8 10-14 10" fill="none" stroke="#a3131c" stroke-width="3"/>
+   <path d="M16 10l18 14M-12 10l-20 16" stroke="#d1202b" stroke-width="8" stroke-linecap="round"/>
+   <path d="M34 24l10 52M-32 26l-14 46" stroke="#3a4148" stroke-width="2.5" stroke-linecap="round"/>
+   <circle cx="2" cy="-12" r="11" fill="#15181b"/>
+   <path d="M-4 -14h14v6h-14Z" fill="#8fd3e8"/>
+  </g>
+ </svg>
+</section>
+
+<section class="facts band" aria-labelledby="fh">
+ <div class="in">
+  <h2 id="fh" data-i="fH"></h2>
+  <div class="fgrid" id="facts"></div>
+  <div class="creds" id="creds"></div>
+ </div>
+</section>
+
+<section class="band" id="oferta">
+ <div class="in">
+  <h2 data-i="oH"></h2>
+  <p class="lead" data-i="oL"></p>
+  <div class="ogrid" id="offer"></div>
+ </div>
+</section>
+
+<section class="band proc">
+ <div class="in">
+  <h2 data-i="pH"></h2>
+  <p class="lead" data-i="pL"></p>
+  <div class="steps" id="steps"></div>
+ </div>
+</section>
+
+<section class="band" id="o-mnie">
+ <div class="in ab">
+  <div class="ph" data-i="photo"></div>
+  <div>
+   <h2 data-i="aH"></h2>
+   <div id="about"></div>
+   <div class="tl" id="tl"></div>
+  </div>
+ </div>
+</section>
+
+<section class="band pl" id="gdzie">
+ <div class="in">
+  <h2 data-i="gH"></h2>
+  <p class="lead" data-i="gL"></p>
+  <div class="pgrid" id="places"></div>
+  <p class="online" data-i="gOn"></p>
+ </div>
+</section>
+
+<section class="band">
+ <div class="in">
+  <h2 data-i="rH"></h2>
+  <p class="lead" data-i="rL"></p>
+  <div class="rgrid" id="rev"></div>
+ </div>
+</section>
+
+<section class="band alt" id="blog">
+ <div class="in">
+  <h2 data-i="bH"></h2>
+  <p class="lead" data-i="bL"></p>
+  <div class="bgrid" id="posts"></div>
+  <p class="note" data-i="bN"></p>
+ </div>
+</section>
+
+<section class="band ct" id="kontakt">
+ <div class="in cg">
+  <div>
+   <h2 data-i="cH"></h2>
+   <p class="lead" data-i="cL"></p>
+   <div class="ch">
+    <a href="tel:+48600000000"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1Z"/></svg><div><b data-i="cPh"></b><span>+48 600 000 000</span></div></a>
+    <a href="https://wa.me/48600000000" id="wa2"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg><div><b>WhatsApp</b><span>+48 600 000 000</span></div></a>
+    <a href="mailto:kontakt@skiexpert.ski"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5h18c.6 0 1 .4 1 1v12c0 .6-.4 1-1 1H3c-.6 0-1-.4-1-1V6c0-.6.4-1 1-1Zm9 7.2L4 7.3V17h16V7.3l-8 4.9Zm0-2.3L19.2 7H4.8L12 9.9Z"/></svg><div><b>E-mail</b><span>kontakt@skiexpert.ski</span></div></a>
+    <a href="https://www.instagram.com/afterfiftyfit/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><div><b>Instagram</b><span>@afterfiftyfit</span></div></a>
+   </div>
+   <p class="note" style="color:#ffe3e4" data-i="cNote"></p>
+  </div>
+  <form id="f" novalidate>
+   <label><span data-i="fName"></span><input id="f-name" name="name" autocomplete="name" required></label>
+   <label><span data-i="fCon"></span><input id="f-con" name="contact" autocomplete="tel" required></label>
+   <label><span data-i="fType"></span><select id="f-type" name="type"></select></label>
+   <label><span data-i="fWhere"></span><select id="f-where" name="where"></select></label>
+   <label class="full"><span data-i="fWhen"></span><input id="f-when" name="when"></label>
+   <label class="full"><span data-i="fMsg"></span><textarea id="f-msg" name="msg"></textarea></label>
+   <label class="chk full"><input type="checkbox" id="f-ok" required><span data-i="fOk"></span></label>
+   <div class="fb full"><button class="btn p" type="submit" data-i="fSend"></button><button class="btn g" type="button" id="f-wa" data-i="fWa"></button></div>
+   <div id="ok" class="full" role="status"></div>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer class="band" style="padding-block:36px">
+ <div class="in">
+  <span class="wm">ski<b>expert</b>.ski</span>
+  <span data-i="foot"></span>
+ </div>
+</footer>
+<a class="wa" href="https://wa.me/48600000000" id="wa3" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+
+<script>
+{
+const WA='48600000000';
+const IC={
+ind:'<path d="M24 6a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm-8 14h16l-2 12h-4l-2 10h-2l-2-10h-4Z" fill="currentColor"/>',
+grp:'<circle cx="14" cy="12" r="4" fill="currentColor"/><circle cx="34" cy="12" r="4" fill="currentColor"/><circle cx="24" cy="10" r="5" fill="currentColor"/><path d="M6 36l4-16h8l2 8 2-10h4l2 10 2-8h8l4 16Z" fill="currentColor"/>',
+fam:'<circle cx="16" cy="10" r="5" fill="currentColor"/><circle cx="32" cy="18" r="4" fill="currentColor"/><path d="M8 42l3-24h10l3 24Zm19 0 2-16h6l2 16Z" fill="currentColor"/>',
+adv:'<path d="M4 40 20 12l8 12 6-8 10 24Z" fill="currentColor"/><path d="M12 40c8-6 6-12 16-14" stroke="#fff" stroke-width="3" fill="none"/>',
+fit:'<rect x="4" y="18" width="6" height="12" rx="2" fill="currentColor"/><rect x="38" y="18" width="6" height="12" rx="2" fill="currentColor"/><rect x="10" y="14" width="6" height="20" rx="2" fill="currentColor"/><rect x="32" y="14" width="6" height="20" rx="2" fill="currentColor"/><rect x="16" y="22" width="16" height="4" fill="currentColor"/>',
+eq:'<path d="M10 42 30 4l4 2-20 38Zm10 0L40 4l4 2-20 38Z" fill="currentColor"/>',
+onl:'<rect x="4" y="8" width="40" height="26" rx="3" fill="none" stroke="currentColor" stroke-width="4"/><path d="M16 42h16M24 34v8" stroke="currentColor" stroke-width="4"/><path d="M20 15v12l10-6Z" fill="currentColor"/>',
+cta:'<path d="M6 8h36v24H20l-10 8v-8H6Z" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>'
+};
+const mtn=(h,c)=>`<svg viewBox="0 0 400 110" preserveAspectRatio="none" aria-hidden="true"><rect width="400" height="110" fill="${c}"/><path d="${h}" fill="#2c343b"/><path d="${h}" fill="#e9eef2" clip-path="inset(0 0 62% 0)"/></svg>`;
+const PK=['M0 110 90 50 140 75 230 20 300 60 340 45 400 70V110Z','M0 110 70 70 150 40 230 75 300 55 400 85V110Z','M0 110 60 60 120 80 200 15 270 65 330 35 400 60V110Z','M0 110 80 40 150 70 220 30 310 70 400 45V110Z'];
+const SK=['#3d2a2e','#26333d','#2a3540','#30302a'];
+
+const T={
+pl:{
+title:'SkiExpert: instruktor narciarstwa, Czarna Góra i Alpy',
+desc:'Lekcje narciarstwa, snowboardu i biegówek dla dzieci, dorosłych i rodzin. Instruktor z doświadczeniem ze St. Moritz i Hintertux. Czarna Góra, Szklarska Poręba, konsultacje online.',
+nOffer:'Oferta',nAbout:'O mnie',nPlaces:'Gdzie uczę',nBlog:'Blog',nContact:'Kontakt',nCta:'Umów lekcję',
+h1:'Lekcje narciarstwa z instruktorem ze St. Moritz i Hintertux',
+lead:'Jestem Krzysztof. Pochodzę ze Szklarskiej Poręby, pięć lat uczyłem w Szwajcarii, prawie siedem na lodowcu Hintertux. Dziś najczęściej spotkasz mnie na Czarnej Górze, 120 km od Wrocławia, a online w każdym miejscu.',
+b1:'Napisz do mnie',
+disc:'Narty zjazdowe, snowboard, biegówki i przygotowanie kondycyjne. Dla dzieci, dorosłych i całych rodzin.',
+fH:'Doświadczenie, które da się sprawdzić',
+facts:[['5 lat','instruktor w St. Moritz i Bivio. Uczyłem tam m.in. członków rodziny królewskiej i znane osoby.'],['~7 lat','szef techniczny austriackiej szkoły narciarskiej na lodowcu Hintertux, jako pierwszy Polak uczący na tym lodowcu.'],['40+ lat','w Szklarskiej Porębie: hotel ze szkołą narciarską i pierwsze w Polsce profesjonalne przedszkole narciarskie.'],['2×','wicemistrz Polski: wśród instruktorów narciarstwa (SITN PZN) i w biathlonie.']],
+creds:['Instruktor PZN / SITN','Tiroler Skilehrerverband, jako pierwszy Polak','Narciarstwo zjazdowe','Snowboard','Narciarstwo biegowe','Trener personalny','Szkolenia instruktorów w Austrii i Szwajcarii'],
+oH:'Co mogę dla Ciebie zrobić',
+oL:'Każdą współpracę zaczynamy od krótkiej rozmowy. Potem dobieram formę: na stoku, online albo jedno i drugie.',
+offer:[['ind','Lekcje indywidualne','Dla małych dzieci i dla dorosłych. Cała uwaga instruktora na Tobie, tempo dopasowane do Twoich możliwości.','Narty, snowboard, biegówki'],['grp','Lekcje grupowe','Małe grupy o podobnym poziomie: znajomi, rodziny, firmy i kluby.','Dzieci i dorośli'],['fam','Rodziny z dziećmi','Dzieci uczą się przez zabawę, rodzice dopracowują technikę, a wszyscy jeżdżą razem jeszcze tego samego dnia.','Od najmłodszych'],['adv','Doskonalenie techniki','Dla narciarzy z większymi wymaganiami: carving, trudniejsze trasy, podniesienie kwalifikacji.','Zaawansowani'],['fit','Przygotowanie ciała do sezonu','Jako trener personalny układam plan: siła nóg, korpus, równowaga, mobilność. Od pierwszego treningu do pierwszego zjazdu.','Trening personalny'],['eq','Doradztwo sprzętowe','Jakie narty, buty, deska czy biegówki pasują do Twojego poziomu i budżetu. Zanim kupisz albo wypożyczysz.','Sprzęt'],['onl','Konsultacje online','Rozmowa wideo z dowolnego miejsca: analiza nagrania z jazdy, plan treningu, odpowiedzi przed wyjazdem.','Online'],['cta','Nie wiesz, co wybrać?','Napisz w dwóch zdaniach, kim jesteś na nartach i czego chcesz. Zaproponuję najlepszą formę.','Napisz do mnie']],
+pH:'Od pierwszego treningu do pewnej jazdy',
+pL:'Mogę poprowadzić cały proces albo tylko jego część.',
+steps:[['Rozmowa','Poznaję Twój poziom, cel, zdrowie i termin wyjazdu. Telefonicznie, przez WhatsApp lub online.'],['Przygotowanie','Plan treningowy na kilka tygodni przed sezonem: siła, stabilizacja, równowaga.'],['Sprzęt','Dobieramy narty, buty lub deskę, żeby sprzęt pomagał, a nie przeszkadzał.'],['Stok','Lekcje na Czarnej Górze, w Szklarskiej Porębie albo w Alpach.'],['Dalej','Uwagi, nagrania i plan na kolejny wyjazd. Kontakt zostaje.']],
+photo:'Miejsce na Twoje prawdziwe zdjęcie na stoku, najlepiej ze St. Moritz lub Hintertux',
+aH:'Krzysztof, narciarz ze Szklarskiej Poręby',
+about:['Pochodzę ze Szklarskiej Poręby i mieszkałem tam ponad 40 lat. Prowadziłem hotel ze szkołą narciarską i jako pierwszy w Polsce zorganizowałem profesjonalne przedszkole narciarskie.','Potem były Alpy. Jako pierwszy Polak uczyłem na lodowcu Hintertux, gdzie przez prawie siedem lat byłem szefem technicznym austriackiej szkoły narciarskiej. Pięć lat mieszkałem w Szwajcarii, w St. Moritz i Bivio. W obu krajach prowadziłem też szkolenia dla instruktorów.','W Polsce byłem prezesem Czarna Góra SA, dlatego dobrze znam ten ośrodek i chętnie tam uczę. Jako trener personalny pracuję z klientem od wzmocnienia ciała po technikę na stoku. Na Instagramie znajdziesz mnie jako @afterfiftyfit.'],
+tl:[['Szklarska Poręba','Hotel, szkoła narciarska, pierwsze w Polsce przedszkole narciarskie'],['Hintertux, Austria','Prawie 7 lat, szef techniczny szkoły narciarskiej'],['St. Moritz i Bivio, Szwajcaria','5 lat nauki i szkoleń instruktorów'],['Czarna Góra','Prezes Czarna Góra SA, dziś moje główne miejsce nauki']],
+gH:'Gdzie uczę',gL:'Na stoku w Polsce i w Alpach, a online wszędzie.',
+places:[['Czarna Góra','Masyw Śnieżnika, ok. 120 km od Wrocławia','Moje główne miejsce. Ośrodek, którym kiedyś kierowałem: trasy dla początkujących i dla wymagających.'],['Szklarska Poręba','Karkonosze','Moje rodzinne miasto. Narty zjazdowe i biegówki na Polanie Jakuszyckiej, po uzgodnieniu.'],['Hintertux','Tyrol, Austria','Lodowiec, na którym jeździ się prawie cały rok. Wyjazdy po uzgodnieniu.'],['St. Moritz','Gryzonia, Szwajcaria','Pięć sezonów doświadczenia. Lekcje i opieka na wyjeździe po uzgodnieniu.']],
+gOn:'Online: konsultacje, plan treningowy i dobór sprzętu, gdziekolwiek jesteś.',
+rH:'Opinie kursantów',rL:'Tu pojawią się prawdziwe opinie kursantów i rekomendacje szkół narciarskich.',
+rev:['Miejsce na opinię z Google lub od kursanta: imię, miejscowość, rodzaj zajęć.','Miejsce na rekomendację szkoły narciarskiej z Austrii lub Szwajcarii.','Miejsce na opinię rodzica, którego dziecko uczyło się jeździć.'],
+bH:'Blog',bL:'Porady dla narciarzy, rodziców i tych, którzy chcą wrócić do formy.',
+posts:[['Przygotowanie','6 tygodni do sezonu: ćwiczenia na nogi i równowagę','Prosty plan na dom i siłownię, który zmniejsza ryzyko kontuzji.'],['Dzieci','Pierwsze narty dziecka: kiedy zacząć i jak nie zniechęcić','Czego nauczyło mnie prowadzenie przedszkola narciarskiego.'],['Sprzęt','Jak wybrać buty narciarskie, żeby nie bolały','Rozmiar, sztywność i dopasowanie krok po kroku.'],['Gdzie jeździć','Czarna Góra: trasy dla początkujących i zaawansowanych','Przewodnik po ośrodku od osoby, która nim kierowała.']],
+bN:'Przykładowe tematy pierwszych wpisów.',
+cH:'Napisz, umówimy się',cL:'Odpowiadam osobiście. Napisz, czego potrzebujesz, a zaproponuję termin i formę zajęć.',
+cPh:'Telefon',cNote:'Numer telefonu i e-mail to przykłady do podmiany.',
+fName:'Imię',fCon:'Telefon lub e-mail',fType:'Czego szukasz?',fWhere:'Gdzie?',fWhen:'Kiedy? (orientacyjnie)',fMsg:'Wiadomość',
+fOk:'Zgadzam się na kontakt w sprawie mojego zapytania.',fSend:'Wyślij wiadomość',fWa:'Wyślij przez WhatsApp',
+types:['Lekcja indywidualna','Lekcja grupowa','Zajęcia dla rodziny','Doskonalenie techniki','Przygotowanie kondycyjne','Doradztwo sprzętowe','Konsultacja online'],
+wheres:['Czarna Góra','Szklarska Poręba','Hintertux','St. Moritz','Online','Jeszcze nie wiem'],
+okMsg:'Dziękuję, odezwę się wkrótce. W podglądzie formularz jeszcze nic nie wysyła: podłączymy go do skrzynki przy publikacji strony.',
+errMsg:'Uzupełnij imię, kontakt i zaznacz zgodę.',
+waHi:'Dzień dobry, piszę ze strony skiexpert.ski.',
+foot:'Instruktor narciarstwa, snowboardu i narciarstwa biegowego. Czarna Góra, Szklarska Poręba, Hintertux, St. Moritz.'
+},
+de:{
+title:'SkiExpert: Skilehrer in Polen und den Alpen',
+desc:'Ski-, Snowboard- und Langlaufunterricht für Kinder, Erwachsene und Familien. Skilehrer mit Erfahrung in St. Moritz und Hintertux. Czarna Góra, Szklarska Poręba, Online-Beratung.',
+nOffer:'Angebot',nAbout:'Über mich',nPlaces:'Wo ich unterrichte',nBlog:'Blog',nContact:'Kontakt',nCta:'Stunde anfragen',
+h1:'Skiunterricht mit einem Skilehrer aus St. Moritz und Hintertux',
+lead:'Ich bin Krzysztof. Ich stamme aus Szklarska Poręba, habe fünf Jahre in der Schweiz und fast sieben Jahre am Hintertuxer Gletscher unterrichtet. Heute finden Sie mich meist in Czarna Góra in Niederschlesien und online überall.',
+b1:'Schreiben Sie mir',
+disc:'Ski alpin, Snowboard, Langlauf und Konditionstraining. Für Kinder, Erwachsene und ganze Familien.',
+fH:'Erfahrung, die man nachprüfen kann',
+facts:[['5 Jahre','Skilehrer in St. Moritz und Bivio. Zu meinen Gästen gehörten unter anderem Mitglieder einer Königsfamilie und Prominente.'],['~7 Jahre','technischer Leiter einer österreichischen Skischule am Hintertuxer Gletscher, als erster Pole, der dort unterrichtete.'],['40+ Jahre','in Szklarska Poręba: Hotel mit Skischule und der erste professionelle Skikindergarten Polens.'],['2×','polnischer Vizemeister: bei den Skilehrern (SITN PZN) und im Biathlon.']],
+creds:['Skilehrer PZN / SITN','Tiroler Skilehrerverband, als erster Pole','Ski alpin','Snowboard','Langlauf','Personal Trainer','Ausbildung von Skilehrern in Österreich und der Schweiz'],
+oH:'Was ich für Sie tun kann',
+oL:'Jede Zusammenarbeit beginnt mit einem kurzen Gespräch. Danach wähle ich die passende Form: auf der Piste, online oder beides.',
+offer:[['ind','Privatstunden','Für kleine Kinder und Erwachsene. Die volle Aufmerksamkeit des Lehrers, Tempo nach Ihren Möglichkeiten.','Ski, Snowboard, Langlauf'],['grp','Gruppenunterricht','Kleine Gruppen mit ähnlichem Niveau: Freunde, Familien, Firmen und Vereine.','Kinder und Erwachsene'],['fam','Familien mit Kindern','Kinder lernen spielerisch, Eltern verfeinern ihre Technik, und am selben Tag fahren alle gemeinsam.','Für die Kleinsten'],['adv','Technik verbessern','Für anspruchsvolle Skifahrer: Carving, schwierigere Pisten, höhere Qualifikation.','Fortgeschrittene'],['fit','Körperliche Vorbereitung','Als Personal Trainer erstelle ich Ihren Plan: Beinkraft, Rumpf, Gleichgewicht, Beweglichkeit. Vom ersten Training bis zur ersten Abfahrt.','Personal Training'],['eq','Ausrüstungsberatung','Welche Ski, Schuhe, welches Board oder welche Langlaufski zu Ihrem Niveau und Budget passen. Bevor Sie kaufen oder leihen.','Ausrüstung'],['onl','Online-Beratung','Videogespräch von überall: Analyse Ihres Fahrvideos, Trainingsplan, Antworten vor der Reise.','Online'],['cta','Unsicher, was passt?','Schreiben Sie in zwei Sätzen, wie Sie fahren und was Sie erreichen möchten. Ich schlage die beste Form vor.','Schreiben Sie mir']],
+pH:'Vom ersten Training zum sicheren Fahren',
+pL:'Ich begleite den ganzen Weg oder nur einen Teil davon.',
+steps:[['Gespräch','Ich lerne Ihr Niveau, Ihr Ziel, Ihre Gesundheit und Ihren Reisetermin kennen. Telefonisch, per WhatsApp oder online.'],['Vorbereitung','Trainingsplan für einige Wochen vor der Saison: Kraft, Stabilität, Gleichgewicht.'],['Ausrüstung','Wir wählen Ski, Schuhe oder Board, damit die Ausrüstung hilft und nicht stört.'],['Piste','Unterricht in Czarna Góra, Szklarska Poręba oder in den Alpen.'],['Danach','Hinweise, Videos und ein Plan für die nächste Reise. Der Kontakt bleibt.']],
+photo:'Platz für Ihr echtes Foto auf der Piste, am besten aus St. Moritz oder Hintertux',
+aH:'Krzysztof, Skifahrer aus Szklarska Poręba',
+about:['Ich stamme aus Szklarska Poręba und habe dort über 40 Jahre gelebt. Ich führte ein Hotel mit Skischule und gründete den ersten professionellen Skikindergarten in Polen.','Dann kamen die Alpen. Als erster Pole unterrichtete ich am Hintertuxer Gletscher und war dort fast sieben Jahre technischer Leiter einer österreichischen Skischule. Fünf Jahre lebte ich in der Schweiz, in St. Moritz und Bivio. In beiden Ländern habe ich auch Skilehrer ausgebildet.','In Polen war ich Vorstandsvorsitzender der Czarna Góra SA, deshalb kenne ich dieses Skigebiet sehr gut. Als Personal Trainer begleite ich Sie von der Kräftigung bis zur Technik auf der Piste. Auf Instagram finden Sie mich als @afterfiftyfit.'],
+tl:[['Szklarska Poręba','Hotel, Skischule, erster Skikindergarten Polens'],['Hintertux, Österreich','Fast 7 Jahre technischer Leiter einer Skischule'],['St. Moritz und Bivio, Schweiz','5 Jahre Unterricht und Skilehrerausbildung'],['Czarna Góra','Vorstandsvorsitzender der Czarna Góra SA, heute mein Hauptort']],
+gH:'Wo ich unterrichte',gL:'Auf der Piste in Polen und in den Alpen, online überall.',
+places:[['Czarna Góra','Glatzer Schneegebirge, ca. 120 km von Breslau','Mein Hauptort. Ein Skigebiet, das ich früher geleitet habe: Pisten für Anfänger und Anspruchsvolle.'],['Szklarska Poręba','Riesengebirge','Meine Heimatstadt. Ski alpin und Langlauf in Jakuszyce, nach Absprache.'],['Hintertux','Tirol, Österreich','Ein Gletscher, auf dem man fast das ganze Jahr fährt. Reisen nach Absprache.'],['St. Moritz','Graubünden, Schweiz','Fünf Saisons Erfahrung. Unterricht und Begleitung nach Absprache.']],
+gOn:'Online: Beratung, Trainingsplan und Ausrüstungswahl, wo immer Sie sind.',
+rH:'Stimmen von Schülern',rL:'Hier erscheinen echte Bewertungen von Schülern und Empfehlungen von Skischulen.',
+rev:['Platz für eine Google-Bewertung oder Schülerstimme: Name, Ort, Art des Unterrichts.','Platz für eine Empfehlung einer Skischule aus Österreich oder der Schweiz.','Platz für die Stimme eines Elternteils, dessen Kind Skifahren gelernt hat.'],
+bH:'Blog',bL:'Tipps für Skifahrer, Eltern und alle, die wieder in Form kommen wollen.',
+posts:[['Vorbereitung','6 Wochen bis zur Saison: Übungen für Beine und Gleichgewicht','Ein einfacher Plan für zu Hause und das Studio, der das Verletzungsrisiko senkt.'],['Kinder','Die ersten Ski Ihres Kindes: wann beginnen und wie nicht entmutigen','Was mich die Leitung eines Skikindergartens gelehrt hat.'],['Ausrüstung','Skischuhe wählen, die nicht drücken','Größe, Härte und Passform Schritt für Schritt.'],['Wo fahren','Czarna Góra: Pisten für Anfänger und Fortgeschrittene','Ein Führer durch das Skigebiet von jemandem, der es geleitet hat.']],
+bN:'Beispielthemen für die ersten Beiträge.',
+cH:'Schreiben Sie mir',cL:'Ich antworte persönlich. Schreiben Sie, was Sie brauchen, und ich schlage Termin und Form vor.',
+cPh:'Telefon',cNote:'Telefonnummer und E-Mail sind Beispiele und werden ersetzt.',
+fName:'Name',fCon:'Telefon oder E-Mail',fType:'Was suchen Sie?',fWhere:'Wo?',fWhen:'Wann? (ungefähr)',fMsg:'Nachricht',
+fOk:'Ich bin einverstanden, wegen meiner Anfrage kontaktiert zu werden.',fSend:'Nachricht senden',fWa:'Per WhatsApp senden',
+types:['Privatstunde','Gruppenunterricht','Familienunterricht','Technik verbessern','Konditionstraining','Ausrüstungsberatung','Online-Beratung'],
+wheres:['Czarna Góra','Szklarska Poręba','Hintertux','St. Moritz','Online','Noch offen'],
+okMsg:'Danke, ich melde mich bald. In der Vorschau sendet das Formular noch nichts: Es wird beim Veröffentlichen mit dem Postfach verbunden.',
+errMsg:'Bitte Name und Kontakt angeben und die Zustimmung ankreuzen.',
+waHi:'Guten Tag, ich schreibe über skiexpert.ski.',
+foot:'Skilehrer für Ski alpin, Snowboard und Langlauf. Czarna Góra, Szklarska Poręba, Hintertux, St. Moritz.'
+},
+en:{
+title:'SkiExpert: ski instructor in Poland and the Alps',
+desc:'Ski, snowboard and cross-country lessons for children, adults and families. An instructor with experience in St. Moritz and Hintertux. Czarna Góra, Szklarska Poręba, online coaching.',
+nOffer:'Lessons',nAbout:'About me',nPlaces:'Where I teach',nBlog:'Blog',nContact:'Contact',nCta:'Book a lesson',
+h1:'Ski lessons with an instructor from St. Moritz and Hintertux',
+lead:'I am Krzysztof. I come from Szklarska Poręba, taught for five years in Switzerland and almost seven on the Hintertux glacier. Today you will usually find me at Czarna Góra, 120 km from Wrocław, and online anywhere.',
+b1:'Write to me',
+disc:'Alpine skiing, snowboarding, cross-country and fitness preparation. For children, adults and whole families.',
+fH:'Experience you can check',
+facts:[['5 years','instructor in St. Moritz and Bivio. My guests included members of a royal family and well-known people.'],['~7 years','technical director of an Austrian ski school on the Hintertux glacier, the first Pole to teach there.'],['40+ years','in Szklarska Poręba: a hotel with a ski school and the first professional ski kindergarten in Poland.'],['2×','Polish runner-up: among ski instructors (SITN PZN) and in biathlon.']],
+creds:['PZN / SITN instructor','Tiroler Skilehrerverband, first Pole','Alpine skiing','Snowboard','Cross-country','Personal trainer','Instructor training in Austria and Switzerland'],
+oH:'How I can help',
+oL:'Every collaboration starts with a short conversation. Then I choose the format: on the slope, online, or both.',
+offer:[['ind','Private lessons','For small children and adults. The instructor’s full attention, at a pace that suits you.','Ski, snowboard, cross-country'],['grp','Group lessons','Small groups of similar level: friends, families, companies and clubs.','Children and adults'],['fam','Families with children','Kids learn through play, parents refine their technique, and everyone skis together the same day.','From the youngest'],['adv','Technique coaching','For demanding skiers: carving, harder runs, raising your qualifications.','Advanced'],['fit','Body preparation','As a personal trainer I build your plan: leg strength, core, balance, mobility. From the first workout to the first run.','Personal training'],['eq','Equipment advice','Which skis, boots, board or cross-country skis suit your level and budget. Before you buy or rent.','Equipment'],['onl','Online coaching','A video call from anywhere: analysis of your ski video, a training plan, answers before your trip.','Online'],['cta','Not sure what to choose?','Tell me in two sentences how you ski and what you want. I will suggest the best format.','Write to me']],
+pH:'From the first workout to confident skiing',
+pL:'I can guide the whole process or just part of it.',
+steps:[['Talk','I learn your level, goal, health and travel dates. By phone, WhatsApp or online.'],['Prepare','A training plan for the weeks before the season: strength, stability, balance.'],['Equipment','We choose skis, boots or a board that help rather than hinder.'],['Slope','Lessons at Czarna Góra, Szklarska Poręba or in the Alps.'],['After','Notes, videos and a plan for your next trip. We stay in touch.']],
+photo:'Space for your real photo on the slope, ideally from St. Moritz or Hintertux',
+aH:'Krzysztof, a skier from Szklarska Poręba',
+about:['I come from Szklarska Poręba and lived there for over 40 years. I ran a hotel with a ski school and set up the first professional ski kindergarten in Poland.','Then came the Alps. I was the first Pole to teach on the Hintertux glacier, where for almost seven years I was technical director of an Austrian ski school. I lived in Switzerland for five years, in St. Moritz and Bivio. In both countries I also trained instructors.','In Poland I was president of Czarna Góra SA, so I know the resort very well and like to teach there. As a personal trainer I work with clients from building strength to technique on the slope. On Instagram you will find me as @afterfiftyfit.'],
+tl:[['Szklarska Poręba','Hotel, ski school, Poland’s first ski kindergarten'],['Hintertux, Austria','Almost 7 years as ski school technical director'],['St. Moritz and Bivio, Switzerland','5 years of teaching and instructor training'],['Czarna Góra','President of Czarna Góra SA, today my main base']],
+gH:'Where I teach',gL:'On the slopes in Poland and the Alps, and online anywhere.',
+places:[['Czarna Góra','Śnieżnik Massif, about 120 km from Wrocław','My main base. A resort I once ran: runs for beginners and for demanding skiers.'],['Szklarska Poręba','Karkonosze mountains','My home town. Alpine skiing and cross-country at Jakuszyce, by arrangement.'],['Hintertux','Tyrol, Austria','A glacier you can ski almost all year. Trips by arrangement.'],['St. Moritz','Graubünden, Switzerland','Five seasons of experience. Lessons and trip support by arrangement.']],
+gOn:'Online: coaching, training plans and equipment advice, wherever you are.',
+rH:'What students say',rL:'Real reviews from students and recommendations from ski schools will appear here.',
+rev:['Space for a Google review or student quote: name, town, type of lesson.','Space for a recommendation from a ski school in Austria or Switzerland.','Space for a quote from a parent whose child learned to ski.'],
+bH:'Blog',bL:'Advice for skiers, parents and anyone getting back into shape.',
+posts:[['Preparation','6 weeks to the season: exercises for legs and balance','A simple home and gym plan that lowers the risk of injury.'],['Children','Your child’s first skis: when to start and how not to put them off','What running a ski kindergarten taught me.'],['Equipment','How to choose ski boots that don’t hurt','Size, flex and fit, step by step.'],['Where to ski','Czarna Góra: runs for beginners and advanced skiers','A guide to the resort from someone who ran it.']],
+bN:'Example topics for the first posts.',
+cH:'Write to me',cL:'I answer personally. Tell me what you need and I will suggest a date and format.',
+cPh:'Phone',cNote:'The phone number and e-mail are examples to be replaced.',
+fName:'Name',fCon:'Phone or e-mail',fType:'What are you looking for?',fWhere:'Where?',fWhen:'When? (roughly)',fMsg:'Message',
+fOk:'I agree to be contacted about my enquiry.',fSend:'Send message',fWa:'Send via WhatsApp',
+types:['Private lesson','Group lesson','Family lesson','Technique coaching','Fitness preparation','Equipment advice','Online coaching'],
+wheres:['Czarna Góra','Szklarska Poręba','Hintertux','St. Moritz','Online','Not sure yet'],
+okMsg:'Thank you, I will be in touch soon. In this preview the form does not send anything yet: it will be connected to the mailbox when the site goes live.',
+errMsg:'Please add your name and contact, and tick the consent box.',
+waHi:'Hello, I am writing from skiexpert.ski.',
+foot:'Instructor for alpine skiing, snowboarding and cross-country. Czarna Góra, Szklarska Poręba, Hintertux, St. Moritz.'
+}};
+
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let L='pl';
+
+function render(l){
+ const t=T[l];L=l;
+ document.documentElement.lang=l;document.title=t.title;$('#mdesc').content=t.desc;
+ document.querySelectorAll('[data-i]').forEach(e=>{e.textContent=t[e.dataset.i]});
+ document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+ $('#facts').innerHTML=t.facts.map(([a,b])=>`<div><strong>${esc(a)}</strong><span>${esc(b)}</span></div>`).join('');
+ $('#creds').innerHTML=t.creds.map(c=>`<span>${esc(c)}</span>`).join('');
+ $('#offer').innerHTML=t.offer.map(([i,h,p,s])=>`<${i==='cta'?'a href="#kontakt" style="text-decoration:none"':'div'} class="o${i==='cta'?' cta':''}"><svg viewBox="0 0 48 48" aria-hidden="true">${IC[i]}</svg><h3>${esc(h)}</h3><p>${esc(p)}</p><small${i==='cta'?' style="color:#ff8a90"':''}>${esc(s)}</small></${i==='cta'?'a':'div'}>`).join('');
+ $('#steps').innerHTML=t.steps.map(([h,p])=>`<div class="st"><i></i><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('');
+ $('#about').innerHTML=t.about.map(p=>`<p>${esc(p)}</p>`).join('');
+ $('#tl').innerHTML=t.tl.map(([a,b])=>`<div><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join('');
+ $('#places').innerHTML=t.places.map(([h,r,p],i)=>`<div class="pc${i===0?' main':''}">${mtn(PK[i],SK[i])}<div><h3>${esc(h)}</h3><em>${esc(r)}</em><p>${esc(p)}</p></div></div>`).join('');
+ $('#rev').innerHTML=t.rev.map(r=>`<div class="rv"><q>„</q>${esc(r)}</div>`).join('');
+ $('#posts').innerHTML=t.posts.map(([c,h,p])=>`<article class="bp"><small>${esc(c)}</small><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`).join('');
+ const keep=[$('#f-type').selectedIndex,$('#f-where').selectedIndex];
+ $('#f-type').innerHTML=t.types.map(o=>`<option>${esc(o)}</option>`).join('');
+ $('#f-where').innerHTML=t.wheres.map(o=>`<option>${esc(o)}</option>`).join('');
+ if(keep[0]>0)$('#f-type').selectedIndex=keep[0];if(keep[1]>0)$('#f-where').selectedIndex=keep[1];
+ const wa='https://wa.me/'+WA+'?text='+encodeURIComponent(t.waHi);
+ ['#wa1','#wa2','#wa3'].forEach(s=>$(s).href=wa);
+ $('#ok').classList.remove('on');
+ try{localStorage.setItem('lang',l)}catch(e){}
+}
+
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>render(b.dataset.l)));
+
+function msg(){
+ const t=T[L],v=id=>$(id).value.trim();
+ return [t.waHi,'',t.fName+': '+v('#f-name'),t.fCon+': '+v('#f-con'),t.fType+' '+v('#f-type'),t.fWhere+' '+v('#f-where'),v('#f-when')?t.fWhen+': '+v('#f-when'):'',v('#f-msg')].filter(Boolean).join('\n');
+}
+function valid(){
+ const ok=$('#f-name').value.trim()&&$('#f-con').value.trim()&&$('#f-ok').checked;
+ if(!ok){$('#ok').textContent=T[L].errMsg;$('#ok').classList.add('on')}
+ return ok;
+}
+$('#f').addEventListener('submit',e=>{e.preventDefault();if(!valid())return;$('#ok').textContent=T[L].okMsg;$('#ok').classList.add('on')});
+$('#f-wa').addEventListener('click',()=>{if(!valid())return;const u='https://wa.me/'+WA+'?text='+encodeURIComponent(msg());const a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove()});
+
+let start='pl';
+try{const s=localStorage.getItem('lang');if(T[s])start=s;else{const n=(navigator.language||'').slice(0,2);if(T[n])start=n}}catch(e){}
+render(start);
+}
+</script>
+</body>
+</html>
