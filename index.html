@@ -110,12 +110,12 @@ header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 9
 
 /* about */
 .ab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:start}
-.ph{aspect-ratio:4/5;border-radius:16px;background:repeating-linear-gradient(135deg,var(--ice) 0 14px,transparent 14px 28px),var(--card);border:2px dashed var(--line);display:grid;place-items:center;text-align:center;padding:24px;color:var(--mut);font-weight:600}
+.ph{display:block;width:100%;max-width:440px;height:auto;border-radius:16px}
 .tl{margin-top:28px;border-left:3px solid var(--redk);padding-left:22px}
 .tl div{margin-bottom:18px}
 .tl b{display:block;font:800 22px/1.1 var(--h)}
 .tl span{font-size:16px;color:var(--mut)}
-@media(max-width:820px){.ab{grid-template-columns:minmax(0,1fr)}.ph{aspect-ratio:16/10}}
+@media(max-width:820px){.ab{grid-template-columns:minmax(0,1fr)}.ph{max-width:380px}}
 
 /* places */
 .pl{background:var(--dark);color:#fff}
@@ -269,7 +269,7 @@ footer .wm{color:#fff}
 
 <section class="band" id="o-mnie">
  <div class="in ab">
-  <div class="ph" data-i="photo"></div>
+  <img class="ph" src="portret.jpg" width="941" height="1672" loading="lazy" data-alt="photo" alt="Krzysztof, instruktor narciarstwa, z nartą">
   <div>
    <h2 data-i="aH"></h2>
    <div id="about"></div>
@@ -375,7 +375,7 @@ offer:[['ind','Lekcje indywidualne','Dla małych dzieci i dla dorosłych. Cała 
 pH:'Od pierwszego treningu do pewnej jazdy',
 pL:'Mogę poprowadzić cały proces albo tylko jego część.',
 steps:[['Rozmowa','Poznaję Twój poziom, cel, zdrowie i termin wyjazdu. Telefonicznie, przez WhatsApp lub online.'],['Przygotowanie','Plan treningowy na kilka tygodni przed sezonem: siła, stabilizacja, równowaga.'],['Sprzęt','Dobieramy narty, buty lub deskę, żeby sprzęt pomagał, a nie przeszkadzał.'],['Stok','Lekcje na Czarnej Górze, w Szklarskiej Porębie albo w Alpach.'],['Dalej','Uwagi, nagrania i plan na kolejny wyjazd. Kontakt zostaje.']],
-photo:'Miejsce na Twoje prawdziwe zdjęcie na stoku, najlepiej ze St. Moritz lub Hintertux',
+photo:'Krzysztof, instruktor narciarstwa, z nartą',
 aH:'Krzysztof, narciarz ze Szklarskiej Poręby',
 about:['Pochodzę ze Szklarskiej Poręby i mieszkałem tam ponad 40 lat. Prowadziłem hotel ze szkołą narciarską i jako pierwszy w Polsce zorganizowałem profesjonalne przedszkole narciarskie.','Potem były Alpy. Jako pierwszy Polak uczyłem na lodowcu Hintertux, gdzie przez prawie siedem lat byłem szefem technicznym austriackiej szkoły narciarskiej. Pięć lat mieszkałem w Szwajcarii, w St. Moritz i Bivio. W obu krajach prowadziłem też szkolenia dla instruktorów.','W Polsce byłem prezesem Czarna Góra SA, dlatego dobrze znam ten ośrodek i chętnie tam uczę. Jako trener personalny pracuję z klientem od wzmocnienia ciała po technikę na stoku. Na Instagramie znajdziesz mnie jako @afterfiftyfit.'],
 tl:[['Szklarska Poręba','Hotel, szkoła narciarska, pierwsze w Polsce przedszkole narciarskie'],['Hintertux, Austria','Prawie 7 lat, szef techniczny szkoły narciarskiej'],['St. Moritz i Bivio, Szwajcaria','5 lat nauki i szkoleń instruktorów'],['Czarna Góra','Prezes Czarna Góra SA, dziś moje główne miejsce nauki']],
@@ -415,7 +415,7 @@ offer:[['ind','Privatstunden','Für kleine Kinder und Erwachsene. Die volle Aufm
 pH:'Vom ersten Training zum sicheren Fahren',
 pL:'Ich begleite den ganzen Weg oder nur einen Teil davon.',
 steps:[['Gespräch','Ich lerne Ihr Niveau, Ihr Ziel, Ihre Gesundheit und Ihren Reisetermin kennen. Telefonisch, per WhatsApp oder online.'],['Vorbereitung','Trainingsplan für einige Wochen vor der Saison: Kraft, Stabilität, Gleichgewicht.'],['Ausrüstung','Wir wählen Ski, Schuhe oder Board, damit die Ausrüstung hilft und nicht stört.'],['Piste','Unterricht in Czarna Góra, Szklarska Poręba oder in den Alpen.'],['Danach','Hinweise, Videos und ein Plan für die nächste Reise. Der Kontakt bleibt.']],
-photo:'Platz für Ihr echtes Foto auf der Piste, am besten aus St. Moritz oder Hintertux',
+photo:'Krzysztof, Skilehrer, mit einem Ski',
 aH:'Krzysztof, Skifahrer aus Szklarska Poręba',
 about:['Ich stamme aus Szklarska Poręba und habe dort über 40 Jahre gelebt. Ich führte ein Hotel mit Skischule und gründete den ersten professionellen Skikindergarten in Polen.','Dann kamen die Alpen. Als erster Pole unterrichtete ich am Hintertuxer Gletscher und war dort fast sieben Jahre technischer Leiter einer österreichischen Skischule. Fünf Jahre lebte ich in der Schweiz, in St. Moritz und Bivio. In beiden Ländern habe ich auch Skilehrer ausgebildet.','In Polen war ich Vorstandsvorsitzender der Czarna Góra SA, deshalb kenne ich dieses Skigebiet sehr gut. Als Personal Trainer begleite ich Sie von der Kräftigung bis zur Technik auf der Piste. Auf Instagram finden Sie mich als @afterfiftyfit.'],
 tl:[['Szklarska Poręba','Hotel, Skischule, erster Skikindergarten Polens'],['Hintertux, Österreich','Fast 7 Jahre technischer Leiter einer Skischule'],['St. Moritz und Bivio, Schweiz','5 Jahre Unterricht und Skilehrerausbildung'],['Czarna Góra','Vorstandsvorsitzender der Czarna Góra SA, heute mein Hauptort']],
@@ -455,7 +455,7 @@ offer:[['ind','Private lessons','For small children and adults. The instructor�
 pH:'From the first workout to confident skiing',
 pL:'I can guide the whole process or just part of it.',
 steps:[['Talk','I learn your level, goal, health and travel dates. By phone, WhatsApp or online.'],['Prepare','A training plan for the weeks before the season: strength, stability, balance.'],['Equipment','We choose skis, boots or a board that help rather than hinder.'],['Slope','Lessons at Czarna Góra, Szklarska Poręba or in the Alps.'],['After','Notes, videos and a plan for your next trip. We stay in touch.']],
-photo:'Space for your real photo on the slope, ideally from St. Moritz or Hintertux',
+photo:'Krzysztof, ski instructor, holding a ski',
 aH:'Krzysztof, a skier from Szklarska Poręba',
 about:['I come from Szklarska Poręba and lived there for over 40 years. I ran a hotel with a ski school and set up the first professional ski kindergarten in Poland.','Then came the Alps. I was the first Pole to teach on the Hintertux glacier, where for almost seven years I was technical director of an Austrian ski school. I lived in Switzerland for five years, in St. Moritz and Bivio. In both countries I also trained instructors.','In Poland I was president of Czarna Góra SA, so I know the resort very well and like to teach there. As a personal trainer I work with clients from building strength to technique on the slope. On Instagram you will find me as @afterfiftyfit.'],
 tl:[['Szklarska Poręba','Hotel, ski school, Poland’s first ski kindergarten'],['Hintertux, Austria','Almost 7 years as ski school technical director'],['St. Moritz and Bivio, Switzerland','5 years of teaching and instructor training'],['Czarna Góra','President of Czarna Góra SA, today my main base']],
@@ -487,6 +487,7 @@ function render(l){
  const t=T[l];L=l;
  document.documentElement.lang=l;document.title=t.title;$('#mdesc').content=t.desc;
  document.querySelectorAll('[data-i]').forEach(e=>{e.textContent=t[e.dataset.i]});
+ document.querySelectorAll('[data-alt]').forEach(e=>{e.alt=t[e.dataset.alt]});
  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
  $('#facts').innerHTML=t.facts.map(([a,b])=>`<div><strong>${esc(a)}</strong><span>${esc(b)}</span></div>`).join('');
  $('#creds').innerHTML=t.creds.map(c=>`<span>${esc(c)}</span>`).join('');
